@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "Name": "Dairy"
+  },
+  {
+    "Id": 2,
+    "Name": "Meat & Seafood"
+  },
+  {
+    "Id": 3,
+    "Name": "Produce"
+  },
+  {
+    "Id": 4,
+    "Name": "Bakery"
+  },
+  {
+    "Id": 5,
+    "Name":"Beverages"
+  },
+  {
+    "Id": 6,
+    "Name": "Pantry Staples"
+  },
+  {
+    "Id": 7,
+    "Name": "Frozen Foods"
+  },
+  {
+    "Id": 8,
+    "Name": "Cleaning Supplies"
+  },
+  {
+    "Id": 9,
+    "Name": "Electronics"
+  }
+]

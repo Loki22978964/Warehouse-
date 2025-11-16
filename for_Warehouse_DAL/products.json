@@ -1,0 +1,66 @@
+[
+  {
+    "Id": 1,
+    "Name": "Milk 2.5%",
+    "Brand": "Lactel",
+    "Price": 45.50,
+    "Quantity": 150,
+    "CategoryId": 1
+  },
+  {
+    "Id": 2,
+    "Name": "Cheddar Cheese",
+    "Brand": "Komo",
+    "Price": 120.00,
+    "Quantity": 80,
+    "CategoryId": 1
+  },
+  {
+    "Id": 3,
+    "Name": "Chicken Fillet",
+    "Brand": "Nasha Ryaba",
+    "Price": 180.75,
+    "Quantity": 200,
+    "CategoryId": 2
+  },
+  {
+    "Id": 4,
+    "Name": "Apples",
+    "Brand": "Gala",
+    "Price": 25.00,
+    "Quantity": 500,
+    "CategoryId": 3
+  },
+  {
+    "Id": 5,
+    "Name": "Baguette",
+    "Brand": "Local Bakery",
+    "Price": 30.00,
+    "Quantity": 60,
+    "CategoryId": 4
+  },
+  {
+    "Id": 6,
+    "Name": "Mineral Water",
+    "Brand": "Morshinska",
+    "Price": 22.00,
+    "Quantity": 300,
+    "CategoryId": 5
+  },
+  {
+    "Id": 7,
+    "Name": "Spaghetti",
+    "Brand": "Chumak",
+    "Price": 55.00,
+    "Quantity": 250,
+    "CategoryId": 6
+  },
+  {
+    "Id": 8,
+    "Name": "Salmon Steak",
+    "Brand": "Norway",
+    "Price": 350.00,
+    "Quantity": 50,
+    "CategoryId": 2
+  }
+]
